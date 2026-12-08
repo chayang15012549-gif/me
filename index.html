@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume | ชยังกูร ช่างเหล็ก</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#b1121f; --red-dark:#74060f; --accent:#b1121f; --bg:#fff; --text:#2b2022; --soft:#fcedee;
+  --bs-body-font-family:'Prompt',sans-serif;
+}
+body{background:var(--bg);color:var(--text);font-weight:300;line-height:1.7}
+.sidebar{background:linear-gradient(170deg,var(--red),var(--red-dark));color:#fff}
+.avatar{width:130px;height:130px;border-radius:50%;border:4px solid #fff;background:#fff;color:var(--red);font-size:3rem;font-weight:700;object-fit:cover}
+.sidebar .nav-link{color:#ffd9dc;border-radius:.5rem;padding:.45rem 1rem}
+.sidebar .nav-link:hover,.sidebar .nav-link.active{background:#fff;color:var(--red)}
+.contact{font-size:.88rem;overflow-wrap:anywhere}
+.contact i{width:1.6rem;display:inline-block}
+section{padding:3.5rem 0;scroll-margin-top:70px;border-bottom:1px solid var(--soft)}
+h1{font-weight:700;font-size:clamp(2rem,5vw,3.2rem);color:var(--accent)}
+h2{font-weight:500;color:var(--accent);margin-bottom:1.75rem}
+h3{font-size:1.1rem;font-weight:500;margin:0}
+.timeline{border-left:3px solid var(--accent);padding-left:1.5rem}
+.item{position:relative;margin-bottom:2rem}
+.item::before{content:"";position:absolute;left:calc(-1.5rem - 9px);top:.35rem;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.year{color:var(--accent);font-size:.9rem;font-weight:500}
+.progress{height:8px;background:var(--soft)}
+.progress-bar{background:var(--accent)}
+.project{background:var(--soft);border-radius:1rem;padding:1.5rem;height:100%}
+
+@media (min-width:992px){
+  .sidebar{position:fixed;inset:0 auto 0 0;width:300px;overflow-y:auto;align-items:flex-start;padding:1.5rem}
+  .sidebar .container-fluid{flex-direction:column;padding:0}
+  .sidebar .navbar-collapse{width:100%}
+  .sidebar .navbar-nav{flex-direction:column;width:100%}
+  main{margin-left:300px}
+}
+@media (prefers-color-scheme:dark){
+  :root{color-scheme:dark;--bg:#1b1213;--text:#f3e6e7;--soft:#33191c;--accent:#ff6b75}
+}
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sidebar{position:static}
+  .sidebar .navbar-collapse{display:block!important}
+  .sidebar .nav,.navbar-toggler,.navbar-brand,.btn{display:none!important}
+  main{margin-left:0}
+}
+</style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#menu" data-bs-offset="100" tabindex="0">
+
+<!-- ===== Sidebar Navbar ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark sidebar sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand d-lg-none" href="#about">ชยังกูร ช่างเหล็ก</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="เปิดเมนู">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse flex-column" id="menu">
+      <div class="text-center w-100 mt-3 mt-lg-0">
+        <!-- ใส่รูปจริง: <img src="profile.jpg" class="avatar" alt="รูปโปรไฟล์"> -->
+        <div class="avatar d-inline-flex align-items-center justify-content-center">ชช</div>
+        <div class="fs-4 fw-medium mt-3">ชยังกูร ช่างเหล็ก</div>
+        <div class="fw-light">Full Stack Developer</div>
+      </div>
+      <ul class="list-unstyled contact w-100 my-3 py-3 border-top border-bottom border-light border-opacity-25">
+        <li><i class="bi bi-calendar-event"></i>15 มกราคม 2538</li>
+        <li><i class="bi bi-geo-alt"></i>กรุงเทพมหานคร</li>
+        <li><i class="bi bi-telephone"></i>081-234-5678</li>
+        <li><i class="bi bi-envelope"></i>somchai@example.com</li>
+        <li><i class="bi bi-github"></i>github.com/somchai</li>
+      </ul>
+      <ul class="navbar-nav nav gap-1">
+        <li class="nav-item"><a class="nav-link" href="#about"><i class="bi bi-person me-2"></i>เกี่ยวกับฉัน</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience"><i class="bi bi-briefcase me-2"></i>ประสบการณ์</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education"><i class="bi bi-mortarboard me-2"></i>การศึกษา</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills"><i class="bi bi-code-slash me-2"></i>ทักษะ</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects"><i class="bi bi-folder me-2"></i>ผลงาน</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== Content ===== -->
+<main>
+  <div class="container px-4 px-lg-5" style="max-width:920px">
+
+    <section id="about">
+      <h1>สวัสดีครับ ผมชยังกูร</h1>
+      <p class="fs-5">นักพัฒนาเว็บที่มีประสบการณ์กว่า 5 ปี ถนัดสร้างระบบที่ใช้งานง่าย รวดเร็ว และดูแลรักษาต่อได้ ชอบทำงานร่วมกับทีมและเรียนรู้เทคโนโลยีใหม่อยู่เสมอ</p>
+      <a href="mailto:somchai@example.com" class="btn btn-danger rounded-pill px-4 me-2">ส่งอีเมลหาผม</a>
+      <button onclick="window.print()" class="btn btn-outline-danger rounded-pill px-4">พิมพ์ / บันทึก PDF</button>
+    </section>
+
+    <section id="experience">
+      <h2>ประสบการณ์ทำงาน</h2>
+      <div class="timeline">
+        <div class="item">
+          <div class="year">2564 – ปัจจุบัน</div>
+          <h3>Senior Developer, บริษัท เทคโนโลยี จำกัด</h3>
+          <p class="mb-0">พัฒนาระบบ E-Commerce ลดเวลาโหลดหน้าเว็บลง 40% และเป็นพี่เลี้ยงให้ทีมนักพัฒนา 3 คน</p>
+        </div>
+        <div class="item">
+          <div class="year">2561 – 2564</div>
+          <h3>Web Developer, บริษัท ดิจิทัล โซลูชัน จำกัด</h3>
+          <p class="mb-0">ออกแบบและพัฒนาเว็บไซต์องค์กรกับ REST API ให้ลูกค้ากว่า 20 ราย</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>การศึกษา</h2>
+      <div class="timeline">
+        <div class="item">
+          <div class="year">2557 – 2561</div>
+          <h3>วิทยาศาสตรบัณฑิต สาขาวิทยาการคอมพิวเตอร์</h3>
+          <p class="mb-0">มหาวิทยาลัยตัวอย่าง เกรดเฉลี่ย 3.45</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>ทักษะ</h2>
+      <div class="row g-4">
+        <div class="col-md-6">HTML / CSS / Bootstrap<div class="progress"><div class="progress-bar" style="width:90%"></div></div></div>
+        <div class="col-md-6">JavaScript<div class="progress"><div class="progress-bar" style="width:85%"></div></div></div>
+        <div class="col-md-6">PHP / Laravel<div class="progress"><div class="progress-bar" style="width:80%"></div></div></div>
+        <div class="col-md-6">MySQL<div class="progress"><div class="progress-bar" style="width:75%"></div></div></div>
+      </div>
+      <p class="mt-4 mb-0">ภาษา: ไทย (ภาษาแม่), อังกฤษ (สื่อสารในงานได้ดี)</p>
+    </section>
+
+    <section id="projects" class="border-0">
+      <h2>ผลงาน</h2>
+      <div class="row g-4">
+        <div class="col-md-6"><div class="project"><h3>ระบบร้านค้าออนไลน์</h3><p class="mb-0">ตะกร้าสินค้า ชำระเงินด้วย QR และระบบหลังบ้าน</p></div></div>
+        <div class="col-md-6"><div class="project"><h3>ระบบจองห้องประชุม</h3><p class="mb-0">จองผ่านปฏิทินและแจ้งเตือนผ่านอีเมล</p></div></div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// ปิดเมนูอัตโนมัติบนมือถือหลังเลือกหัวข้อ
+document.querySelectorAll('#menu .nav-link').forEach(a => a.addEventListener('click', () => {
+  if (window.innerWidth < 992) bootstrap.Collapse.getOrCreateInstance('#menu', {toggle:false}).hide();
+}));
+</script>
+</body>
+</html>
